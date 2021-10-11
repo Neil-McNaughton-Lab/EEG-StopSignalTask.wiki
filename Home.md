@@ -30,14 +30,14 @@ Additionally, I will also discuss the external functions ([subject GUI](https://
 
 ## Parallel Ports:
 In Figure 1 (c) there are six parallel port tiggers that occur, labelled in red. Five during each trial and one at the start of each block. These triggers occured at:
-- 1 = Start of experiment block
-- 2 = Start of subject attention focus circle
-- 4 = Start of stimulus display
-- 8 = Start of stop sound
-- 16 = Left or right keyboard press
-- 32 = Start of feedback display
-- 64 = Start of variable inter trial interval
-- 128 = End of entire experiment
+- `1` = Start of experiment block
+- `2` = Start of subject attention focus circle
+- `4` = Start of stimulus display
+- `8` = Start of stop sound
+- `16` = Left or right keyboard press
+- `32` = Start of feedback display
+- `64` = Start of variable inter trial interval
+- `128` = End of entire experiment
 
 Information about where the builder PsychoPy builder components for each parallel port trigger is located can be found under Section 1.7.
 

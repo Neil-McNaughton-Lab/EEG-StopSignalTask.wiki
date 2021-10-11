@@ -28,6 +28,21 @@ been labelled 1 through to 7 respectively. These steps consist of:
 
 Additionally, I will also discuss the external functions ([subject GUI](https://github.com/Neil-McNaughton-Lab/EEG-StopSignalTask/wiki/Subject-Information-GUI) and [sound testing script](https://github.com/Neil-McNaughton-Lab/EEG-StopSignalTask/wiki/Test-Sound-(PsychoPy-Script))) called prior to the sequence shown in Figure 1 and the conditions file (which is used to determine the number of blocks in a task, the trail types present in each block, and the ratio of left to right arrows present in each block).
 
+## Parallel Ports:
+In Figure 1 (c) there are six parallel port tiggers that occur, labelled in red. Five during each trial and one at the start of each block. These triggers occured at:
+- 1 = Start of experiment block
+- 2 = Start of subject attention focus circle
+- 4 = Start of stimulus display
+- 8 = Start of stop sound
+- 16 = Left or right keyboard press
+- 32 = Start of feedback display
+- 64 = Start of variable inter trial interval
+- 128 = End of entire experiment
+
+Information about where the builder PsychoPy builder components for each parallel port trigger is located can be found under Section 1.7.
+
+
+
 ## Structuring:
 Finally, and of some import, is the structure naming convention I use in this document. The PsychoPy Builder structures tasks in three levels: Routines, Components, and Properties (see Figure 2). When referring to a specific level I will use the following syntax: 'Routine' -> "Component" -> ‘”Property”’. I chose this syntax over the standard folder path syntax to ensure uniqueness. A brief description of level is given below, but for our purposes you just need to know where they’re located in the Builder. 
 

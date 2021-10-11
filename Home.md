@@ -37,8 +37,8 @@ In Figure 1 (c) there are six parallel port tiggers that occur, labelled in red.
 - `64` = Start of variable inter trial interval
 - `128` = End of entire experiment
 
-Information about where the builder PsychoPy builder components for each parallel port trigger is located can be found under Section 1.7.
-
+Information about where the builder PsychoPy builder components for each parallel port trigger is located can be found under 
+[Section 1.7](https://github.com/Neil-McNaughton-Lab/EEG-StopSignalTask/wiki/Parallel-Ports).
 
 
 ## Structuring:

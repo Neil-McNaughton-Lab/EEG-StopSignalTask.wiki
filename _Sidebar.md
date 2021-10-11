@@ -7,6 +7,7 @@
     - [1.4 Inter Stimulus Interval][Sec1p4]
     - [1.5 Feedback Display][Sec1p5]
     - [1.6 Variable Inter Trial Interval][Sec1p6]
+    - [1.7 Parallel Ports][Sec1p7]
   - [2 Python Functions][Sec2]
     - [2.1 Subject Information GUI][Sec2p1]
     - [2.2 Test Sound][Sec2p2]
@@ -23,6 +24,7 @@
 [Sec1p4]: https://github.com/Neil-McNaughton-Lab/EEG-StopSignalTask/wiki/Inter-Stimulus-Interval
 [Sec1p5]: https://github.com/Neil-McNaughton-Lab/EEG-StopSignalTask/wiki/Feedback-Display
 [Sec1p6]: https://github.com/Neil-McNaughton-Lab/EEG-StopSignalTask/wiki/Variable-Inter-Trial-Interval
+[Sec1p7]: https://github.com/Neil-McNaughton-Lab/EEG-StopSignalTask/wiki/Parallel-Ports
 
 [Sec2p1]: https://github.com/Neil-McNaughton-Lab/EEG-StopSignalTask/wiki/Subject-Information-GUI
 [Sec2p2]: https://github.com/Neil-McNaughton-Lab/EEG-StopSignalTask/wiki/Test-Sound-(PsychoPy-Script)
